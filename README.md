@@ -98,5 +98,3 @@ SD 카드의 루트 경로에 `assets` 폴더를 통째로 복사합니다.
 
 ---
 
-**Researcher**: Haengmin Lee  
-**Institution**: Chonnam National University (JNU)
