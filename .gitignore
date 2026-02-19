@@ -1,0 +1,31 @@
+# Ignore build output directory
+/build
+/export
+/_ide
+/.venv
+/__pycache__
+
+# Ignore object files and dependent files
+*.o
+*.d
+*.obj
+*.elf
+*.map
+
+# Ignore logs folder and log files
+/logs
+*.log
+
+# Ignore lock files
+*.lock
+
+# Ignore Vitis specific files
+*.bin
+*.pdi
+*.vitisWorkspace.json
+*.xsa
+*.bit
+
+# Ignore OS specific files
+.DS_Store
+Thumbs.db

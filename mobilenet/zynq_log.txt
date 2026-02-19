@@ -1,0 +1,62 @@
+Opened with baud rate: 115200
+
+===
+
+Zynq MP First Stage Boot Loader 
+Release 2024.2   Feb 14 2026  -  16:34:28
+PMU-FW is not running, certain applications may not be supported.
+mobilenet_bm: bare-metal demo
+SD mounted: 0:/
+Image 2 loaded: 32x32
+terminate called after throwing an instance of 'std::bad_alloc'
+  what():  std::bad_alloc
+
+===
+
+Zynq MP First Stage Boot Loader 
+Release 2024.2   Feb 14 2026  -  16:36:38
+PMU-FW is not running, certain applications may not be supported.
+mobilenet_bm: bare-metal demo
+SD mounted: 0:/
+Image 2 loaded: 32x32
+f_open 0:/assets/dw3x3_c3.bin failed: 4
+
+===
+
+Zynq MP First Stage Boot Loader 
+Release 2024.2   Feb 14 2026  -  16:40:12
+PMU-FW is not running, certain applications may not be supported.
+mobilenet_bm: bare-metal demo
+SD mounted: 0:/
+Image 2 loaded: 32x32
+File 0:/assets/mixed/dw3x3_c3.bin size: 27 bytes
+f_open 0:/assets/mixed/pw1x1_c10x3.bin failed: 6
+
+===
+
+Zynq MP First Stage Boot Loader 
+Release 2024.2   Feb 14 2026  -  16:43:18
+PMU-FW is not running, certain applications may not be supported.
+mobilenet_bm: bare-metal demo
+SD mounted: 0:/
+Image 2 loaded: 32x32
+File 0:/assets/mixed/dw3x3_c3.bin size: 27 bytes
+File 0:/assets/mixed/pw1x1_c10x3.bin size: 30 bytes
+Baseline 8-bit Config Loaded:
+  DW: 8-bit, PW: 8-bit
+File 0:/assets/labels.txt size: 30 bytes
+DWConv (Mixed): 6 ms (6838 us)
+PWConv (Mixed): 7 ms (7441 us)
+AvgPool: 0 ms (493 us)
+Softmax: 0 ms (3 us)
+Top-5:
+ 1) 0 : 40/255 (16%)
+ 2) 7 : 32/255 (13%)
+ 3) 3 : 30/255 (12%)
+ 4) 6 : 28/255 (11%)
+ 5) 2 : 26/255 (10%)
+RAM bytes: in=3072 dw_out=3072 pw_out=10240 sm=10
+Done.
+
+===
+
