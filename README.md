@@ -1,4 +1,4 @@
-# JNU Research: ZCU104 MobileNet Accelerator
+# ZCU104 MobileNet Accelerator
 
 **AI 가속기 연구 프로젝트**
 
